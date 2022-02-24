@@ -1,7 +1,15 @@
-Uberização: app que conecta profissionais da saúde a pessoas.
+Uberização: app que conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app. Possui sistema de review do profissional e para quem atende pessoalmente o user pode avaliar os locais tbm.
+PAGINA DE AGENDA PRA PROFISSIONAIS MOSTRANDO OS HORARIOS DISPONIVEIS. O USER É OBRIGADO A SELECIONAR UMA DATA E HORARIO PARA CONCLUIR A RESRVA/PAGAMENTO
+NOTIFICAÇÃO INFORMANDO QUE O PACIENTE TEM CONSULTA AGENDADA E QUE O PROFISSIONAL TEM PACIENTE. OPÇÃO PRA TROCAR DE DIA E CANCELAR
 
-Online médicos: clínico geral, nutrologo, gástrico, Especialista em Alergia e Imunologia, Especialista em Hematologia e Hemoterapia, pediatria
- demais áreas exceto enfermeiros podem atender online
+AUTEMTICAÇÃO DUPLA CUSTODIA ONLINE E AUTEMTICAÇÃO DUPLA CUSTODIA PESSOALMENTE: APP SOLTA UMA NOTIFICAÇÃO PEDINDO PRA VERIFICAR O ROSTO DO PACIENTE E PROFISSIONAL.
+
+Opção de pagamento somente pelo app
+Clube de fidelidade para pacientes recorrentes (como pacientes de psiquiatria, psicologia, nutri, dermatologista). (IDEIA PAREA CADASTRO PROFISSIONAL: INDICAR SE ELE ESTÁ DISPOSTO A VENDER PACOTES)
+
+
+Online médicos: clínico geral, nutrólogo, gástrico, Especialista em Alergia e Imunologia, Especialista em Hematologia e Hemoterapia, pediatria
+demais áreas exceto enfermeiros podem atender online
 Associação Brasileira de Psiquiatria - ABP.
 CRM
 COREN
