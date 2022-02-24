@@ -1,4 +1,4 @@
-Uberização: app que conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app. Possui sistema de review do profissional e para quem atende pessoalmente o user pode avaliar os locais tbm.
+1. Uberização: app que conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app. Possui sistema de review do profissional e para quem atende pessoalmente o user pode avaliar os locais tbm.
 PAGINA DE AGENDA PRA PROFISSIONAIS MOSTRANDO OS HORARIOS DISPONIVEIS. O USER É OBRIGADO A SELECIONAR UMA DATA E HORARIO PARA CONCLUIR A RESRVA/PAGAMENTO
 NOTIFICAÇÃO INFORMANDO QUE O PACIENTE TEM CONSULTA AGENDADA E QUE O PROFISSIONAL TEM PACIENTE. OPÇÃO PRA TROCAR DE DIA E CANCELAR
 
@@ -15,3 +15,11 @@ CRM
 COREN
 CFN - Conselho Federal de Nutricionistas.
 CPF-Conselho Federal de Psicologia
+
+4. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório, foto, endereço, curso formado, universidade, area de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
+Saida-Profissionais: 
+
+Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se houver e necessário para especialidade solicitada), foto, endereço, histórico médico, histórico de antecedentes criminais. 
+Saida-Paciente: 
+
+
