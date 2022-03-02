@@ -9,14 +9,10 @@ Clube de fidelidade para pacientes recorrentes (como pacientes de psiquiatria, p
 
 
 Online médicos: clínico geral, nutrólogo, gástrico, Especialista em Alergia e Imunologia, Especialista em Hematologia e Hemoterapia, pediatria
-demais áreas exceto enfermeiros podem atender online
-Associação Brasileira de Psiquiatria - ABP.
-CRM
-COREN
-CFN - Conselho Federal de Nutricionistas.
-CPF-Conselho Federal de Psicologia
+demais áreas exceto enfermeiros podem atender online.
 
-4. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório, foto, endereço, curso formado, universidade, area de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
+
+4. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório(ABP,CRM,COREN,CFN,CPF), foto, endereço, curso formado, universidade, area de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
 Saida-Profissionais: 
 
 Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se houver e necessário para especialidade solicitada), foto, endereço, histórico médico, histórico de antecedentes criminais. 
