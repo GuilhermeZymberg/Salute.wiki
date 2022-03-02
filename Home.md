@@ -13,9 +13,10 @@ demais áreas exceto enfermeiros podem atender online.
 
 
 4. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório(ABP,CRM,COREN,CFN,CPF), foto, endereço, curso formado, universidade, area de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
-Saida-Profissionais: 
+Saida-Profissionais: Avaliações dos pacientes, tempo de atuação na área. 
 
 Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se houver e necessário para especialidade solicitada), foto, endereço, histórico médico, histórico de antecedentes criminais. 
-Saida-Paciente: 
+Saida-Paciente: Informações medicas que podem ser mostradas caso o paciente autorize.
+ 
 
 
