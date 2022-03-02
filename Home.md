@@ -2,14 +2,16 @@
 PAGINA DE AGENDA PRA PROFISSIONAIS MOSTRANDO OS HORARIOS DISPONIVEIS. O USER É OBRIGADO A SELECIONAR UMA DATA E HORARIO PARA CONCLUIR A RESRVA/PAGAMENTO
 NOTIFICAÇÃO INFORMANDO QUE O PACIENTE TEM CONSULTA AGENDADA E QUE O PROFISSIONAL TEM PACIENTE. OPÇÃO PRA TROCAR DE DIA E CANCELAR
 
-AUTEMTICAÇÃO DUPLA CUSTODIA ONLINE E AUTEMTICAÇÃO DUPLA CUSTODIA PESSOALMENTE: APP SOLTA UMA NOTIFICAÇÃO PEDINDO PRA VERIFICAR O ROSTO DO PACIENTE E PROFISSIONAL.
+2. Online médicos: clínico geral, nutrólogo, gástrico, Especialista em Alergia e Imunologia, Especialista em Hematologia e Hemoterapia, pediatria
+demais áreas exceto enfermeiros podem atender online.
+
+3. AUTEMTICAÇÃO DUPLA CUSTODIA ONLINE E AUTEMTICAÇÃO DUPLA CUSTODIA PESSOALMENTE: APP SOLTA UMA NOTIFICAÇÃO PEDINDO PRA VERIFICAR O ROSTO DO PACIENTE E PROFISSIONAL.
 
 Opção de pagamento somente pelo app
 Clube de fidelidade para pacientes recorrentes (como pacientes de psiquiatria, psicologia, nutri, dermatologista). (IDEIA PAREA CADASTRO PROFISSIONAL: INDICAR SE ELE ESTÁ DISPOSTO A VENDER PACOTES)
 
 
-Online médicos: clínico geral, nutrólogo, gástrico, Especialista em Alergia e Imunologia, Especialista em Hematologia e Hemoterapia, pediatria
-demais áreas exceto enfermeiros podem atender online.
+
 
 
 4. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório(ABP,CRM,COREN,CFN,CPF), foto, endereço, curso formado, universidade, area de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
