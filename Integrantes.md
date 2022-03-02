@@ -7,3 +7,7 @@ Sou estudante de Ciência da Computação no Centro Universitário FEI. Antes de
 Guilherme Zymberg
 
 Sou estudante de Ciência da Computação no Centro Universitário FEI e tenho um certificado do curso de desenvolvimento de jogos PLAYGAME da escola SAGA
+
+Jhonnathan de Sousa Pessoa
+
+Estudante de Ciência da Computação no Centro Universitário FEI. Tenho experiência em Python, Java, C, HTML, CSS, JAVASCRIPT e também certificado de fluência em Inglês (Avançado),Além de curso avançado de Excel.
