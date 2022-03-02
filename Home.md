@@ -3,9 +3,13 @@
 2. Online médicos: clínico geral, nutrólogo, gástrico, Especialista em Alergia e Imunologia, Especialista em Hematologia e Hemoterapia, pediatria
 demais áreas exceto enfermeiros podem atender online.
 
-3. AUTEMTICAÇÃO DUPLA CUSTODIA ONLINE E AUTEMTICAÇÃO DUPLA CUSTODIA PESSOALMENTE: APP SOLTA UMA NOTIFICAÇÃO PEDINDO PRA VERIFICAR O ROSTO DO PACIENTE E PROFISSIONAL. Possui sistema de review do profissional e para quem atende pessoalmente o user pode avaliar os locais tbm.
-PAGINA DE AGENDA PRA PROFISSIONAIS MOSTRANDO OS HORARIOS DISPONIVEIS. O USER É OBRIGADO A SELECIONAR UMA DATA E HORARIO PARA CONCLUIR A RESRVA/PAGAMENTO
-NOTIFICAÇÃO INFORMANDO QUE O PACIENTE TEM CONSULTA AGENDADA E QUE O PROFISSIONAL TEM PACIENTE. OPÇÃO PRA TROCAR DE DIA E CANCELAR
+3. -Sistema de Segurança. 
+AUTEMTICAÇÃO DUPLA CUSTODIA ONLINE E AUTEMTICAÇÃO DUPLA CUSTODIA PESSOALMENTE: APP SOLTA UMA NOTIFICAÇÃO PEDINDO PRA VERIFICAR O ROSTO DO PACIENTE E PROFISSIONAL. 
+-Sistema de Avaliação do Profissional e Paciente . 
+Possuirá  um sistema de review do profissional, no qual os pacientes avaliarão a consulta que foi realizada e também o profissional.
+-Sistema de Agendamento de consultas.
+Contará com uma pagina de agenda pra profissionais mostrando os horários disponíveis. O paciente é obrigado a selecionar uma data e horário para concluir a reserva/pagamento
+notificação informando que o paciente tem consulta agendada e que o profissional tem paciente. opção pra trocar de dia e cancelar
 
 Opção de pagamento somente pelo app.
 Clube de fidelidade para pacientes recorrentes (como pacientes de psiquiatria, psicologia, nutri, dermatologista). (IDEIA PAREA CADASTRO PROFISSIONAL: INDICAR SE ELE ESTÁ DISPOSTO A VENDER PACOTES)
