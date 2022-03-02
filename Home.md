@@ -5,8 +5,10 @@ demais áreas exceto enfermeiros podem atender online.
 
 3. -Sistema de Segurança. 
 AUTEMTICAÇÃO DUPLA CUSTODIA ONLINE E AUTEMTICAÇÃO DUPLA CUSTODIA PESSOALMENTE: APP SOLTA UMA NOTIFICAÇÃO PEDINDO PRA VERIFICAR O ROSTO DO PACIENTE E PROFISSIONAL. 
+
 -Sistema de Avaliação do Profissional e Paciente . 
 Possuirá  um sistema de review do profissional, no qual os pacientes avaliarão a consulta que foi realizada e também o profissional.
+
 -Sistema de Agendamento de consultas.
 Contará com uma pagina de agenda pra profissionais mostrando os horários disponíveis. O paciente é obrigado a selecionar uma data e horário para concluir a reserva/pagamento
 notificação informando que o paciente tem consulta agendada e que o profissional tem paciente. opção pra trocar de dia e cancelar
