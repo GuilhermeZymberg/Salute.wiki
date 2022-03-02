@@ -7,7 +7,7 @@ demais áreas exceto enfermeiros podem atender online.
 PAGINA DE AGENDA PRA PROFISSIONAIS MOSTRANDO OS HORARIOS DISPONIVEIS. O USER É OBRIGADO A SELECIONAR UMA DATA E HORARIO PARA CONCLUIR A RESRVA/PAGAMENTO
 NOTIFICAÇÃO INFORMANDO QUE O PACIENTE TEM CONSULTA AGENDADA E QUE O PROFISSIONAL TEM PACIENTE. OPÇÃO PRA TROCAR DE DIA E CANCELAR
 
-Opção de pagamento somente pelo app
+Opção de pagamento somente pelo app.
 Clube de fidelidade para pacientes recorrentes (como pacientes de psiquiatria, psicologia, nutri, dermatologista). (IDEIA PAREA CADASTRO PROFISSIONAL: INDICAR SE ELE ESTÁ DISPOSTO A VENDER PACOTES)
 
 
