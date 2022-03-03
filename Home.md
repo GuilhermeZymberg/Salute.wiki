@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/747166358734766084/948740927902605352/unknown.png)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbpmn.io%2F&psig=AOvVaw3M7UK3K-pCGyIWujvEND1r&ust=1646358984789000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLCCrqXrqPYCFQAAAAAdAAAAABAD)
 1. Atualmente, com o aumento da demanda da área da saúde devido a pandemia da COVID-19 e outras doenças, a área da saúde sofre com um alto nível de espera para o atendimento. O aplicativo visa facilitar a procura de atendimento e reduzir o deslocamento. O aplicativo conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app.
 
 2.  O aplicativo pode ser utilizado por profissionais da área de saúde (sem vínculo com hospitais) e pacientes necessitando marcar alguma consulta, seja
