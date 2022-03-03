@@ -27,4 +27,4 @@ Saida-Paciente: Informações medicas sensíveis e pessoais que podem ser mostra
 Fluxograma do aplicativo (parte cliente):
 ![](https://media.discordapp.net/attachments/747166358734766084/948762878318616606/FluxoCadastro.drawio.png?width=1141&height=701)
 Fluxograma do aplicativo (parte profissional):
-![](file:///C:/Users/unifgzymberg/Downloads/CadastroProfissional.drawio.png)
+![](https://drive.google.com/file/d/1IiKEXHmWYEB3sXtxvFIAU7G7RVBBZJ7G/view?usp=sharing)
