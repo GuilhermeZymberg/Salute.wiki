@@ -1,4 +1,4 @@
-1. Atualmente, com o aumento da demanda da área da saúde devido a pandemia da COVID-19 e outras doenças, a área da saúde sofre com um alto nível de espera para o atendimento. O aplicativo visa facilitar a procura de atendimento e reduzir o deslocamento. O aplicativo conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app.
+![](https://imgur.com/rxxLDex)1. Atualmente, com o aumento da demanda da área da saúde devido a pandemia da COVID-19 e outras doenças, a área da saúde sofre com um alto nível de espera para o atendimento. O aplicativo visa facilitar a procura de atendimento e reduzir o deslocamento. O aplicativo conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app.
 
 2.  O aplicativo pode ser utilizado por profissionais da área de saúde (sem vínculo com hospitais) e pacientes necessitando marcar alguma consulta, seja
 presencial ou online.
