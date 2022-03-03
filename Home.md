@@ -23,3 +23,6 @@ O aplicativo também manda uma notificação informando que o paciente tem consu
 Saida-Profissionais: Prontuário.
 Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se houver e necessário para especialidade solicitada), foto, endereço, histórico médico, histórico de antecedentes criminais.
 Saida-Paciente: Informações medicas sensíveis e pessoais que podem ser mostradas caso o paciente autorize respeitando a LGPD, Prontuário.
+
+Fluxograma do aplicativo:
+![](blob:https://web.whatsapp.com/256d614a-72f4-442b-8799-3e17a7c53719)
