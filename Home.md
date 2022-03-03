@@ -24,5 +24,7 @@ Saida-Profissionais: Prontuário.
 Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se houver e necessário para especialidade solicitada), foto, endereço, histórico médico, histórico de antecedentes criminais.
 Saida-Paciente: Informações medicas sensíveis e pessoais que podem ser mostradas caso o paciente autorize respeitando a LGPD, Prontuário.
 
-Fluxograma do aplicativo:
+Fluxograma do aplicativo (parte cliente):
 ![](https://media.discordapp.net/attachments/747166358734766084/948762878318616606/FluxoCadastro.drawio.png?width=1141&height=701)
+Fluxograma do aplicativo (parte profissional):
+![](file:///C:/Users/unifgzymberg/Downloads/CadastroProfissional.drawio.png)
