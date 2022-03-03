@@ -6,18 +6,18 @@ presencial ou online.
 3. -Sistema de Segurança. 
 Autenticação dupla custodia online e autenticação dupla custodia pessoalmente: o aplicativo solta uma notificação pedindo pra verificar o rosto do paciente e profissional. 
 
--Sistema de Avaliação do Profissional e Paciente. 
+    -Sistema de Avaliação do Profissional e Paciente. 
 Possuirá um sistema de avaliação do profissional, no qual os pacientes avaliarão a consulta que foi realizada e também o profissional.
 
--Sistema de Agendamento de consultas.
+    -Sistema de Agendamento de consultas.
 Contará com uma pagina de agenda pra profissionais mostrando os horários disponíveis. O paciente é obrigado a selecionar uma data e horário para concluir a reserva/pagamento
 O aplicativo também manda uma notificação informando que o paciente tem consulta agendada e para o profissional também. O aplicativo também terá uma opção pra trocar de dia e cancelar.
 
--O aplicativo consta com a sua própria opção de pagamento.
+    -O aplicativo consta com a sua própria opção de pagamento.
 
--Clube de fidelidade para pacientes recorrentes. 
+    -Clube de fidelidade para pacientes recorrentes. 
 
--Opção de agendar apenas uma sessão ou comprar um pacote de sessões para pacientes recorrentes (como pacientes de psiquiatria, psicologia, nutri, dermatologista)
+    -Opção de agendar apenas uma sessão ou comprar um pacote de sessões para pacientes recorrentes (como pacientes de psiquiatria, psicologia, nutri, dermatologista)
 
 4. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório(ABP,CRM,COREN,CFN,CPF), foto, endereço, curso formado, universidade, área de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
 Saida-Profissionais: Prontuário.
