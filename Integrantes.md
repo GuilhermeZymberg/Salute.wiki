@@ -11,3 +11,8 @@ Sou estudante de Ciência da Computação no Centro Universitário FEI, tenho in
 Jhonnathan de Sousa Pessoa
 
 Estudante de Ciência da Computação no Centro Universitário FEI. Tenho experiência em Python, Java, C, HTML, CSS, JAVASCRIPT e também certificado de fluência em Inglês (Avançado),Além de curso avançado de Excel.
+
+Evelyn Santana de Brito
+
+Estudante de Ciência da Computação no Centro Universitário FEI. Técnica em Informática Para Internet pela Etec do Parque Belém, tenho experiência em desenvolvimento front-end e back-end, criando soluções web em python-flask. Possuo algumas certificações pela Cisco, tais como: 
+Introduction to IoT e Cybersecurity Essentials.
