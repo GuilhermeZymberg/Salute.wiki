@@ -25,4 +25,4 @@ Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se ho
 Saida-Paciente: Informações medicas sensíveis e pessoais que podem ser mostradas caso o paciente autorize respeitando a LGPD, Prontuário.
 
 Fluxograma do aplicativo:
-![](blob:https://web.whatsapp.com/256d614a-72f4-442b-8799-3e17a7c53719)
+![](https://web.whatsapp.com/256d614a-72f4-442b-8799-3e17a7c53719)
