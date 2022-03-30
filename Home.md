@@ -29,6 +29,5 @@ Fluxograma do aplicativo (parte cliente):
 Fluxograma do aplicativo (parte profissional):
 ![](https://i.imgur.com/rxxLDex.png)
 
-Protótipo de Avaliação do Profissional: ( Feito por Jhonnathan de Sousa Pessoa RA: 22.120.031-4)
-![](https://media.discordapp.net/attachments/958555862992056353/958557884281667605/Sistema_de_Avaliacao.png?width=1018&height=676)
+
 
