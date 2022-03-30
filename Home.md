@@ -30,5 +30,5 @@ Fluxograma do aplicativo (parte profissional):
 ![](https://i.imgur.com/rxxLDex.png)
 
 Protótipo de Avaliação do Profissional:
-![](https://ibb.co/2sbj5xF)
+![](https://photos.app.goo.gl/gm5Zk6VbQCZGGRBQ8)
 
