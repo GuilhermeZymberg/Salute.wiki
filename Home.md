@@ -30,5 +30,5 @@ Fluxograma do aplicativo (parte profissional):
 ![](https://i.imgur.com/rxxLDex.png)
 
 Protótipo de Avaliação do Profissional:
-![](https://discord.com/channels/958555862992056350/958555862992056353/958555909477527612)
+![](https://media.discordapp.net/attachments/958555862992056353/958555909297176576/Sistema_de_Avaliacao.png?width=1018&height=676)
 
