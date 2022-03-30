@@ -4,5 +4,6 @@ Protótipo de Agendamento do Paciente: ( Feito por Vinicius Moura Rodrigues RA: 
 ![Projeto Salute agendamento](https://user-images.githubusercontent.com/99925877/160859773-925cf07e-e3fd-477c-951d-8a7316d2005d.png)
 
 Protótipo de Cancelamento Agendamento do Paciente:
-![Projeto Salute Cancelamento consulta](https://user-images.githubusercontent.com/99925877/160873161-2a9b45fa-8a26-4b12-89e5-aad238cfdaa5.png)
+![Projeto Salute Cancelamento consulta](https://user-images.githubusercontent.com/99925877/160873427-1d7c02dd-d6e6-4e89-aa5a-6e6a48ab400b.png)
+
 
