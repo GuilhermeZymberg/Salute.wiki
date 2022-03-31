@@ -8,4 +8,17 @@ Protótipo de Cancelamento Agendamento do Paciente:( Feito por Vinicius Moura Ro
 Horários marcados profissional e confirmação do recebimento do pagamento ( Feito por Guilherme Zymberg R.A.:22.120.079-3
 ![Esboço Salute](https://user-images.githubusercontent.com/65249150/161163823-9046d52c-7789-4444-9c15-ffdcebad9ac3.png)
 
-![](https://www.figma.com/file/vZiCBA6fSSTlRANOOwEFXs/Esbo%C3%A7o-projeto?node-id=2%3A4)
+Salute +, Perfis, meios de pagamento, itens do menu principal (Feito por Evelyn Santana de Brito R.A: 22.219.002-7)
+![](https://media.discordapp.net/attachments/959221786942275617/959224775035744265/Esboco_projeto_1-1.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959224775241269289/Esboco_projeto_1-2.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959232344617807923/Esboco_projeto_2-1.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959232344894623834/Esboco_projeto_2-2.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959232345091768400/Esboco_projeto_2-3.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234343308521512/Esboco_projeto_3-1.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234343576936508/Esboco_projeto_3-2.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234343832805447/Esboco_projeto_3-3.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234344092860446/Esboco_projeto_3-4.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234344336101426/Esboco_projeto_3-5.png?width=183&height=389)
+![](https://media.discordapp.net/attachments/959221786942275617/959234344638115890/Esboco_projeto_3-6.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234344931713024/Esboco_projeto_3-7.png?width=180&height=390)
+![](https://media.discordapp.net/attachments/959221786942275617/959234345229484032/Esboco_projeto_3-8.png?width=180&height=390)
