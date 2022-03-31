@@ -5,9 +5,7 @@ Protótipo de Agendamento do Paciente: ( Feito por Vinicius Moura Rodrigues RA: 
 ![Projeto Salute Part2](https://user-images.githubusercontent.com/99925877/161163430-0d23de6a-3804-43ab-a01e-6d66a3cf3b87.png)
 Protótipo de Cancelamento Agendamento do Paciente:( Feito por Vinicius Moura Rodrigues RA: 22.120.057-9)
 ![Projeto Salute Cancelamento consulta](https://user-images.githubusercontent.com/99925877/160873427-1d7c02dd-d6e6-4e89-aa5a-6e6a48ab400b.png)
-Protótipo
-![Esboço Salute](https://user-images.githubusercontent.com/65249150/161163754-51ac76f6-26de-40d9-89af-9b87f634e5e7.png)
-Horários marcados profissional e confirmação do recebimento do pagamento
+Horários marcados profissional e confirmação do recebimento do pagamento ( Feito por Guilherme Zymberg R.A.:22.120.079-3
 ![Esboço Salute](https://user-images.githubusercontent.com/65249150/161163823-9046d52c-7789-4444-9c15-ffdcebad9ac3.png)
 
 ![](https://www.figma.com/file/vZiCBA6fSSTlRANOOwEFXs/Esbo%C3%A7o-projeto?node-id=2%3A4)
