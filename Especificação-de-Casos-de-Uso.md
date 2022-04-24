@@ -7,3 +7,9 @@ Vinicius Moura Rodrigues 22.120.057-9
 
 Buscar Profissionais - Evelyn Santana de Brito 22.219.002-7
 ![Especificacao](https://media.discordapp.net/attachments/747166358734766084/967883819476738178/fluxo.PNG) 
+
+* Cadastrar Profissional
+Guilherme Zymberg R.A.:22.120.079-3
+![casodeuso](https://user-images.githubusercontent.com/65249150/165001671-7d7f90cc-7e4e-4356-b592-f7b9afb88166.png)
+
+
