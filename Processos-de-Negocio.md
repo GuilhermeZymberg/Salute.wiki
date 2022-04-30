@@ -29,6 +29,28 @@
 * ### Pagamento Salute +
 ![Pagamento e Salute + drawio](https://user-images.githubusercontent.com/99925877/166106232-cf9c3882-b4c6-4b08-9cbe-f8b3cd7437cd.png)
 
+***
+
+* ### Cadastro Agenda do Profissional 
+![Cadastro agenda medico  drawio](https://user-images.githubusercontent.com/99925877/166116874-ddc39b98-950a-40f2-81df-c5b49297a82b.png)
+
+***
+
+* ### Cancelamento Consulta - Paciente
+![FluxoCadastro-Cancelamento Consulta - Paciente drawio](https://user-images.githubusercontent.com/99925877/166116912-22f72b13-5d02-4d81-8a41-731791f2539f.png)
+
+***
+
+* ### Cancelamento Consulta - Profissional
+![FluxoCadastro-Cancelamento  Consulta - Profissional drawio](https://user-images.githubusercontent.com/99925877/166116937-0c9feaa9-0575-4aae-951e-3c59a523f532.png)
+
+***
+
+* ### Avaliação do Profissional - Paciente
+![FluxoCadastro-Cadastro de Review drawio](https://user-images.githubusercontent.com/99925877/166117000-433a596b-ee57-4516-96ab-8f290a8c783b.png)
+
+
+
 
 
 
