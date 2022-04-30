@@ -25,6 +25,7 @@ Evelyn Santana de Brito 22.219.002-7
 * ### Cadastrar Profissional 
 Guilherme Zymberg R.A.:22.120.079-3
 
-![casodeuso](https://user-images.githubusercontent.com/65249150/165001734-c4d84fd2-d725-44f4-9add-8f490ce3c1e0.png)
+![casodeuso](https://user-images.githubusercontent.com/65249150/166117655-fcd3d61a-4cf1-412e-a291-a9f8b6e58041.PNG)
+
 
 
