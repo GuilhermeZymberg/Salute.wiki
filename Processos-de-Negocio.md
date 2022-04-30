@@ -22,7 +22,7 @@
 ***
 
 * ### Profissional-Adesão do Salute + 
-![Profissional-Adesão Salute + drawio](https://user-images.githubusercontent.com/99925877/166106446-f6387dd4-a50a-439a-90a1-c9394e7b99ed.png)
+![Profissional-Adesão Salute + drawio](https://user-images.githubusercontent.com/99925877/166106486-176dca8a-e21a-4ab2-943f-89be4386461b.png)
 
 ***
 
