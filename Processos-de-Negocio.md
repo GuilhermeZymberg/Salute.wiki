@@ -26,6 +26,11 @@
 
 ***
 
+* ### Pagamento Paciente
+![FluxoCadastro-Pagamento Usuário drawio](https://user-images.githubusercontent.com/99925877/166118414-4f5ad199-564b-4787-b495-cf9aa6d8fa46.png)
+
+***
+
 * ### Pagamento Salute +
 ![Pagamento e Salute + drawio](https://user-images.githubusercontent.com/99925877/166106232-cf9c3882-b4c6-4b08-9cbe-f8b3cd7437cd.png)
 
