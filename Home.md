@@ -26,8 +26,11 @@ O aplicativo também manda uma notificação informando que o paciente tem consu
 
 ### 4. Entrada e Saída de Informações
 4.1. Entrada-Profissionais: Nome, data de nascimento, CPF, RG, documento comprobatório(ABP,CRM,COREN,CFN,CPF), foto, endereço, curso formado, universidade, área de atuação, local de atendimento presencial (se houver), histórico de antecedentes criminais.  
+
 4.2. Saída-Profissionais: Prontuário.
+
 4.3. Entrada-Paciente: Nome, data de nascimento, CPF, RG, anexo de guia médica(se houver e necessário para especialidade solicitada), foto, endereço, histórico médico, histórico de antecedentes criminais.
+
 4.4. Saida-Paciente: Informações medicas sensíveis e pessoais que podem ser mostradas caso o paciente autorize respeitando a LGPD, Prontuário.
 
 
